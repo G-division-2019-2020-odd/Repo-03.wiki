@@ -64,3 +64,13 @@ Shrink Banding- Shrink banding is another form of tubing or sleeve except much s
 Shrink Bags- Shrink bags are very easy to describe. They have three enclosed sides and one open side. Users insert a product inside the bag, seal the open end and apply heat. Shrink bags are most commonly available in PVC, but we offer PVC and food grade polyolefin shrink bags
 
 Industrial Shrink Wrap- Industrial and Marine shrink wrap is often very thick heat shrink wrap made to wrap large objects. One of the most common uses for industrial shrink wrap is the winterization of boats. Industrial shrink wrap can cover and protect boats and other objects during harsh winter months. Industrial shrink wrap is often made from Polyethylene or Polypropylene. Thicknesses often start at 6 Mils and go up to 20 Mils. Several online companies offer Industrial grade shrink wrap. Here are a couple of companies to check out if interested in industrial shrink wrap: Dr Shrink and Big Shrink. 
+
+Single Wound Shrink Wrap– Single wound shrink wrap is an industry term that means a lay flat shrink wrap. It is simply wound onto the roll flat instead of centerfold. Single wound PVC and Polyolefin shrink wrap are very difficult to find these days. Most packaging machines are made for centerfold PVC or Polyolefin shrink wrap. One of the most common single wound shrink wraps is a Polyethylene single wound shrink wrap. Single wound polyethylene rolls are very commonly used with high-speed shrink bundlers for packaging water and a variety of other liquids.
+
+ADVANTAGES OF PLASTIC WRAPPING
+
+1.	PLASTIC WRAPPING IS VERY FLEXIBLE AND ADAPTABLE FORM OF PACKAGING
+2.	IT’S AN EXTREMELY LIGHT WEIGHT STORAGE OPTION 
+3.	PLASTIC WRAPS ARE DURABLE AND CAN WITHSTAND EXTREME CONDITIONS
+4.	HIGH VERSATILITY OF PLASTIC ALLOWS FOR REUSE AND RECYCLE
+5.	HIGHLY ECONOMICAL AND CAN USED IN VARIOUS FIELDS
