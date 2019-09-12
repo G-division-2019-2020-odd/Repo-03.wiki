@@ -13,6 +13,7 @@ The most commonly used plastic wrap is polyolefin.[citation needed] It is availa
 
 Coextrusions and laminations are available for specific mechanical and barrier properties for plastic wrapping food. For example, five layers might be configuration as EP/EVA/copolyester/EVA/EP, where EP is ethylene-propylene and EVA is ethylene-vinyl acetate copolymer
 
+![dd](Capture.PNG)
 
 
 ##  USES 
