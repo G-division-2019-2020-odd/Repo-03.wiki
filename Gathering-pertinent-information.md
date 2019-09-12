@@ -12,3 +12,4 @@ USAGE OF REUSABLE PLASTICS FOR THE PURPOSE OF WRAPPING VARIOUS PRODUCTS OR STALK
 The most commonly used plastic wrap is polyolefin.[citation needed] It is available in a variety of thicknesses, clarities, strengths and shrink ratios. The two primary films can be either crosslinked, or non crosslinked. Other shrink films 
 
 Coextrusions and laminations are available for specific mechanical and barrier properties for plastic wrapping food. For example, five layers might be configuration as EP/EVA/copolyester/EVA/EP, where EP is ethylene-propylene and EVA is ethylene-vinyl acetate copolymer
+
