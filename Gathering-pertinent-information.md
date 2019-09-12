@@ -28,7 +28,7 @@ Shrink bands are applied over parts of packages for tamper resistance or labels.
 It can also combine two packages or parts into a Multi-pack.
 
 
-Plastic wrap is also commonly used within more industrial applications using a heavier weight film. process using a hand held heat gun. The following plastic wrap applications are becoming more widely used and accepted:
+* Plastic wrap is also commonly used within more industrial applications using a heavier weight film. process using a hand held heat gun. The following plastic wrap applications are becoming more widely used and accepted:
 •	Industrial plastic wrap containment of large plant equipment/components,
 •	Scaffold wrap containment of buildings/bridges,
 •	Building temporary shrink wrap structures for storage or other business operational uses,
@@ -42,15 +42,23 @@ Plastic wrap is also commonly used within more industrial applications using a h
 ![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/fd625089c38de8c105e8a8455d0a9744e466c78e/IMAGE2.PNG)
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/fd625089c38de8c105e8a8455d0a9744e466c78e/image3.PNG)
-•	## TYPES OF PLASTIC WRAPPING MACHINES
-• Straight Bar Sealers – These are usually used for the purpose of sealing video tapes, DVDs and CDs. The plastic wrap film is sealed by a separate heat gun, and only a few items can be processed or wrapped on an hourly basis.
-• L-Bar Sealers – These sealers usually seal and cut the shrink wrap film around the product with one single movement of the gears. The plastic film is sealed and cut with electricity, thereby removing the chance of any smoke generation. Polyolefin film is usually used by these sealers.
+
+## TYPES OF PLASTIC WRAPPING MACHINES
+### • Straight Bar Sealers 
+ These are usually used for the purpose of sealing video tapes, DVDs and CDs. The plastic wrap film is sealed by a separate heat gun, and only a few items can be processed or wrapped on an hourly basis.
+
+![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/download.jpg)
+
+### • L-Bar Sealers 
+ These sealers usually seal and cut the shrink wrap film around the product with one single movement of the gears. The plastic film is sealed and cut with electricity, thereby removing the chance of any smoke generation. Polyolefin film is usually used by these sealers.
+
+![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/download%20(1).jpg)
 
 ## TYPES OF PLASTIC WRAPPING
 ### Centerfold Shrink Wrap
  One of the most common types of shrink wrap for retail packaging. Centerfold shrink wrap is folded in half length-ways and placed on a roll. This allows users to slide the product being wrapped between the film, seal the open ends, and then apply heat. Centerfold shrink wrap is most commonly made from PVC and Polyolefin. Some suppliers do offer a Polyethylene centerfold shrink film.
 
-
+![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/9.PNG)
 
 ### Shrink Sleeves
 Another very common type of shrink wrap for retail packaging. Shrink sleeves are often printed on and placed over bottles to brand products. Shrink sleeves often have a lower maximum shrink rate to keep from distorting printing. Preparing plates and design mockups can often be extensive as well as meeting required product minimums. 
