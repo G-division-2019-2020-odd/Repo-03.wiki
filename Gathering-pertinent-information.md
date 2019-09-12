@@ -29,15 +29,15 @@ It can also combine two packages or parts into a Multi-pack.
 
 
 * Plastic wrap is also commonly used within more industrial applications using a heavier weight film. process using a hand held heat gun. The following plastic wrap applications are becoming more widely used and accepted:
-•	Industrial plastic wrap containment of large plant equipment/components,
-•	Scaffold wrap containment of buildings/bridges,
-•	Building temporary shrink wrap structures for storage or other business operational uses,
-•	Marine plastic wrapping of boats and other vehicles,
-•	Plastic wrapping of palletized freight
-•	Packing and ordering of several boxes at one go becomes a lot easier for mail bagging systems
-•	Easily spilled items can be carefully and efficiently packed with continuous band sealers
-•	Almost any kind of package shape can be handled by sleeve wrappers
-•	Any air inside the package is removed by vacuum sealers when the product is being sealed by passing it through a heat tunnel with a shrink film inside the shrink wrap machine
+*  Industrial plastic wrap containment of large plant equipment/components,
+*  Scaffold wrap containment of buildings/bridges,
+*  Building temporary shrink wrap structures for storage or other business operational uses,
+*  Marine plastic wrapping of boats and other vehicles,
+*  Plastic wrapping of palletized freight
+*  Packing and ordering of several boxes at one go becomes a lot easier for mail bagging systems
+*  Easily spilled items can be carefully and efficiently packed with continuous band sealers
+*  Almost any kind of package shape can be handled by sleeve wrappers
+*  Any air inside the package is removed by vacuum sealers when the product is being sealed by passing it through a heat tunnel with a shrink film inside the shrink wrap machine
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/fd625089c38de8c105e8a8455d0a9744e466c78e/IMAGE2.PNG)
 
