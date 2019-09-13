@@ -132,3 +132,19 @@ Industrial and Marine shrink wrap is often very thick heat shrink wrap made to w
 |8|Plastic Wrap |||
 |9|Foam board |||
 |10|30/60 RPM DC Motor|||
+
+
+COST ESTIMATION
+
+TABLE 2 -COST OF COMPONENTS OR MATERIALS USED
+
+|SL.NO|COMPONENTS OR PARTS USED|RETAIL PRICE|ONLINE PRICE|
+|--|--------------------------------------------|---------------------------|-------------|
+|1|ARDUINO UNO R3|500|400|
+|2|L293D MOTOR DRIVE|200|150|
+|3|60/30 RPM DC MOTOR|350|400|
+|4|JUMPER WIRES|50|50|
+|5|BATTERY 9/12|25||
+|6|PVC PIPES|20||
+|7|PLASTIC WRAP|150||
+|8|FOAM BOARD|100||
