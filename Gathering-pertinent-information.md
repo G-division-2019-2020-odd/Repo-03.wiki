@@ -3,9 +3,16 @@
 
 ## •	WHAT IS PLASTIC WRAPPING.?
 PLASTIC WRAPPING MEANS COVERING ANY PRODUCT WITH PLASTIC WRAP.PLASTIC WRAP IS A THIN PLASTIC FILM TYPICALY USED TO COVER PRODUCTS. THE WRAPPER CAN EITHER BE CLEAR OR PRINTED. THEY FORM AROUND LIKE A COVER WHICH HELPS TO KEEP THE CONTENTS COMPACT.
+
+Plastic wrap is a form of food packaging consisting of a thin film of flexible, transparent polymer that clings to itself and to food containers to form a tight seal. The plastic keeps the food fresh by protecting it from air and by preventing dry foods from absorbing moisture and wet foods from losing moisture. It also seals in odors to prevent them from spreading to other foods stored nearby.
+
+Plastic wrap is a form of food packaging consisting of a thin film of flexible, transparent polymer that clings to itself and to food containers to form a tight seal. The plastic keeps the food fresh by protecting it from air and by preventing dry foods from absorbing moisture and wet foods from losing moisture. It also seals in odors to prevent them from spreading to other foods stored nearby.
+
 •	THERE ARE VARIOUS TYPES OF PLASTIC WRAPPING
 •	EXAMPLE :SHRINK WRAPPING
 
+read more-
+http://www.madehow.com/Volume-2/Plastic-Wrap.html#ixzz5ydePYAye
 ## PRINCIPLE 
 USAGE OF REUSABLE PLASTICS FOR THE PURPOSE OF WRAPPING VARIOUS PRODUCTS OR STALKS OF OBJECTS MAINLY HUGE CARTONS WHICH ARE TO BE STORED OR TRANSPORTED .
 ## COMPOSITION
@@ -14,6 +21,20 @@ The most commonly used plastic wrap is polyolefin.[citation needed] It is availa
 Coextrusions and laminations are available for specific mechanical and barrier properties for plastic wrapping food. For example, five layers might be configuration as EP/EVA/copolyester/EVA/EP, where EP is ethylene-propylene and EVA is ethylene-vinyl acetate copolymer
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/fd625089c38de8c105e8a8455d0a9744e466c78e/ss.PNG)
+
+https://en.m.wikipedia.org/wiki/File:Jsc2008e038873_SFSL_Lab_Pack_Room.jpg
+https://en.m.wikipedia.org/wiki/File:SSF_Costco_bakery_pastry_packaging_line.JPG
+https://en.m.wikipedia.org/wiki/File:Auto_Sorting_Packages.jpg
+
+
+## Present Solution for the problem
+
+[see more](https://www.youtube.com/watch?v=EP0vPn1acwc)
+
+### DIY solution for the problem
+Using Arduino we can easily make a plastic wrapping machine at a low cost. By using 2 DC motors where we can use one motor to rotate the product and the other motor to rotate the plastic wrap.
+### DIY Plastic Wrapping Machine
+
 ##  USES 
 Plastic wrap is applied over or around the intended item, often by automated equipment
 
@@ -98,3 +119,16 @@ Industrial and Marine shrink wrap is often very thick heat shrink wrap made to w
 3.	PLASTIC WRAPS ARE DURABLE AND CAN WITHSTAND EXTREME CONDITIONS
 4.	HIGH VERSATILITY OF PLASTIC ALLOWS FOR REUSE AND RECYCLE
 5.	HIGHLY ECONOMICAL AND CAN USED IN VARIOUS FIELDS
+
+|Sr No.|Components/Parts used|Mechanism/ Working principle identified|Links|
+|--|---------------------------------------------|--------------------------------------------|-----------------------------------------------------|
+|1|Arduino Uno R3|AVR ATmega328 Microcontroller|https://en.m.wikipedia.org/wiki/Arduino_Uno|
+|2|L293D Motor driver|Allow DC motors to run forward or backward|http://wiki.sunfounder.cc/index.php?title=L293D_Motor_Driver_Shield|
+|3|Battery of 9/12V|Electrochemistry|https://en.m.wikipedia.org/wiki/Jump_wire|
+|4|M3 and M4 nut and bolts|||
+|5|Jumper Wires |||
+|6|Arduino IDE|C programing and coding||
+|7|PVC pipes |||
+|8|Plastic Wrap |||
+|9|Foam board |||
+|10|30/60 RPM DC Motor|||
