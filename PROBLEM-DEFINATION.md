@@ -39,7 +39,6 @@ The manufacturing industry is planning to automate the process of wrapping the e
 6.BOXES TO BE WRAPPED PER HOUR:25-30
 7.MAXIMUM LOAD TO BE WRAPPED:50 Kg
 
-**FUNCTIONS**
 ||USER FRIENDLY|DURABLE|MORE EFFICIENT|LOW MAINTENANCE|
 |------------------|-|-|-|-|
 |**USER FRIENDLY**|0|0|1|1|
