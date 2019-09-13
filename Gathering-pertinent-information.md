@@ -33,12 +33,13 @@ https://en.m.wikipedia.org/wiki/File:Auto_Sorting_Packages.jpg
 
 [see more](https://www.youtube.com/watch?v=EP0vPn1acwc)
 
-### DIY solution for the problem
-Using Arduino we can easily make a plastic wrapping machine at a low cost. By using 2 DC motors where we can use one motor to rotate the product and the other motor to rotate the plastic wrap.
-
 ![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/SOLN1.PNG)
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/SOLN2.PNG)
+
+### DIY solution for the problem
+Using Arduino we can easily make a plastic wrapping machine at a low cost. By using 2 DC motors where we can use one motor to rotate the product and the other motor to rotate the plastic wrap.
+
 
 ### DIY Plastic Wrapping Machine
 
