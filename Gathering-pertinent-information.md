@@ -134,7 +134,7 @@ Industrial and Marine shrink wrap is often very thick heat shrink wrap made to w
 |10|30/60 RPM DC Motor|||
 
 
-COST ESTIMATION
+### COST ESTIMATION
 
 TABLE 2 -COST OF COMPONENTS OR MATERIALS USED
 
@@ -148,3 +148,53 @@ TABLE 2 -COST OF COMPONENTS OR MATERIALS USED
 |6|PVC PIPES|20||
 |7|PLASTIC WRAP|150||
 |8|FOAM BOARD|100||
+
+### Arduino UNO R3
+
+* 	Microcontroller: Microchip ATmega328P [7]
+* 	Operating Voltage: 5 Volts
+* 	Input Voltage: 7 to 20 Volts
+* 	Digital I/O Pins: 14 (of which 6 provide PWM output)
+* 	Analog Input Pins: 6
+* 	DC Current per I/O Pin: 20 mA
+* 	DC Current for 3.3V Pin: 50 mA
+* 	Flash Memory: 32 KB of which 0.5 KB used by bootloader
+* 	SRAM: 2 KB                                   
+* 	EEPROM: 1 KB
+* 	Clock Speed: 16 MHz  
+* 	Length: 68.6 mm
+*       Width: 53.4 mm
+* 	Weight: 25 g
+
+### L293D 
+* 	 Supply Voltage Range 4.5V to 36V
+* 	600-mA Output current capability per driver
+*       Separate Input-logic supply
+* 	It can drive small DC-geared motors, bipolar stepper motor.
+* 	Pulsed Current 1.2-A Per Driver
+* 	Thermal Shutdown
+* 	Internal ESD Protection
+* 	High-Noise-Immunity Inputs
+
+### 60/30 Rpm DC Motors
+
+* 	 DC supply: 4 to 12V
+* 	RPM: 60 at 12V
+* 	Total length: 46mm
+* 	Motor diameter: 36mm	Motor length: 25mm
+* 	Brush type: Precious metal
+* 	Gear head diameter: 37mm
+* 	Gear head length: 21mm
+* 	Output shaft: Centred
+* 	Shaft diameter: 6mm
+* 	Shaft length: 22mm
+* 	Gear assembly: Spur
+* 	Motor weight: 100gms
+
+### Jumper Wires
+
+A jumper wire is an electrical wire or group of them in a cable, with connector or pin at each end which is normally used to interconnect the components of a bread board or other prototype or test a circuit, internally or with other equipment or components, without soldering.
+
+
+
+
