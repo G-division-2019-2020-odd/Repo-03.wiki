@@ -13,6 +13,8 @@ Plastic wrap is a form of food packaging consisting of a thin film of flexible, 
 
 read more-
 http://www.madehow.com/Volume-2/Plastic-Wrap.html#ixzz5ydePYAye
+
+![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/MCHINE2.jpg)
 ## PRINCIPLE 
 USAGE OF REUSABLE PLASTICS FOR THE PURPOSE OF WRAPPING VARIOUS PRODUCTS OR STALKS OF OBJECTS MAINLY HUGE CARTONS WHICH ARE TO BE STORED OR TRANSPORTED .
 ## COMPOSITION
@@ -33,7 +35,14 @@ https://en.m.wikipedia.org/wiki/File:Auto_Sorting_Packages.jpg
 
 ### DIY solution for the problem
 Using Arduino we can easily make a plastic wrapping machine at a low cost. By using 2 DC motors where we can use one motor to rotate the product and the other motor to rotate the plastic wrap.
+
+![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/SOLN1.PNG)
+
+![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/SOLN2.PNG)
+
 ### DIY Plastic Wrapping Machine
+
+![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/DIY.PNG)
 
 ##  USES 
 Plastic wrap is applied over or around the intended item, often by automated equipment
@@ -151,6 +160,8 @@ TABLE 2 -COST OF COMPONENTS OR MATERIALS USED
 
 ### Arduino UNO R3
 
+![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/r3.PNG)
+
 * 	Microcontroller: Microchip ATmega328P [7]
 * 	Operating Voltage: 5 Volts
 * 	Input Voltage: 7 to 20 Volts
@@ -167,6 +178,9 @@ TABLE 2 -COST OF COMPONENTS OR MATERIALS USED
 * 	Weight: 25 g
 
 ### L293D 
+
+![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/2222.PNG)
+
 * 	 Supply Voltage Range 4.5V to 36V
 * 	600-mA Output current capability per driver
 *       Separate Input-logic supply
@@ -177,6 +191,8 @@ TABLE 2 -COST OF COMPONENTS OR MATERIALS USED
 * 	High-Noise-Immunity Inputs
 
 ### 60/30 Rpm DC Motors
+
+![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/dc%20motor.PNG)
 
 * 	 DC supply: 4 to 12V
 * 	RPM: 60 at 12V
@@ -195,6 +211,6 @@ TABLE 2 -COST OF COMPONENTS OR MATERIALS USED
 
 A jumper wire is an electrical wire or group of them in a cable, with connector or pin at each end which is normally used to interconnect the components of a bread board or other prototype or test a circuit, internally or with other equipment or components, without soldering.
 
-
+![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/jumper%20wire.PNG)
 
 
