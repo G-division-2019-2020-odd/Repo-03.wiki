@@ -11,5 +11,5 @@
 ||ENERGY|NO|NO|
 ||DATA|NO|NO|
 ||MATERIAL|YES|YES|
- ### JUSTIFICATION:The main function of this system is to stores rolls of wraps,which will be used during main process(wrapping).Therefore it has only material interactions will other subsystems.it also shows interaction with indication subsystem i.e notifying when wraps stored gets completely used.
+ ### JUSTIFICATION:The main function of this subsystem is to stores rolls of wraps,which will be used during main process(wrapping).Therefore it has only material interactions will other subsystems.it also shows interaction with indication subsystem i.e notifying when wraps stored gets completely used.
    
