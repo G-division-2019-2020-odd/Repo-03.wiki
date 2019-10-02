@@ -1,8 +1,8 @@
-# Conceptual Designs
-## Design 1
-## Design 2
-## Design 3
-## Design 4
+ # Conceptual Designs
+ ## Design 1
+ ## Design 2
+ ## Design 3
+ ## Design 4
 # IDENTIFIED AND PRIORITIZED OBJECTIVES
 1. Safety
 1. Portability or Mobility
@@ -10,7 +10,7 @@
 1. Lower maintenance
 1. Cost
 
-# Weights assigned to the Objectives
+# WEIGHTS ASSIGNED TO THE OBJECTIVES
 |SL. NO.|OBJECTIVES|WEIGHTS ASSIGNED|
 |--|---------------------------------------------------------|-------------------------------------------------------|
 |1|Safety|9|
@@ -19,7 +19,7 @@
 |4|Maintenance|4|
 |5|Cost|3|
 
-# Pugh chart
+# PUGH CHART
  |S.no|OBJRCTIVES|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
 |--|---------------------------------------------------------|-------------------------------------------------------|----------------------------------------|---------|---------|
  |1|Safety  [9]|||||
@@ -30,3 +30,28 @@
 |6|+ Score|||||
 |7|- Score|||||
 |8|Total Score||||| 
+
+
+## JUSTIFICATION
+|Design no|Objective|Score Given|Justification|
+|------------------|---------------------------------|----------------------------------|---------------------------|
+|1|Safety|9||
+||Usage of standard parts |7||
+||Portability|6||
+||Maintenance|4||
+||Cost|3||
+|2|Safety|9||
+||Usage of standard parts |7||
+||Portability|6||
+||Maintenance|4||
+||Cost|3||
+|1|Safety|9||
+||Usage of standard parts |7||
+||Portability|6||
+||Maintenance|4||
+||Cost|3||
+
+
+
+
+
