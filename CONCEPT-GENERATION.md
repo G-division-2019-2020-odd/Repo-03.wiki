@@ -3,6 +3,7 @@
  ## Design 2
 ![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/IM.jpg)
  ## Design 3
+![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/abd2cca6-fc76-413e-b1f4-9bbb148029a2.jpg)
 
  ## Design 4
 # IDENTIFIED AND PRIORITIZED OBJECTIVES
