@@ -6,10 +6,19 @@
 ### 3. WRAPPING UNIT
 ### 4. INDICATION UNIT
 ## INTERACTIONS BETWEEN THE SUBSYSTEMS
+
 |STORAGE UNIT|TYPE OF INTERATION|WRAPPING UNIT|INDICATION UNIT|
 |-----|----|---|----|
 ||ENERGY|NO|NO|
 ||DATA|NO|NO|
 ||MATERIAL|YES|YES|
  ### JUSTIFICATION:The main function of this subsystem is to stores rolls of wraps,which will be used during main process(wrapping).Therefore it has only material interactions will other subsystems.it also shows interaction with indication subsystem i.e notifying when wraps stored gets completely used.
+
+|WRAPPING UNIT|TYPE OF INTERATION|STORAGE UNIT|INDICATION UNIT|
+|-----|----|---|----|
+||ENERGY|NO|YES|
+||DATA|NO|YES|
+||MATERIAL|YES|NO|
+
+JUSTIFICATION:It's the main subsystem ,which does most of the mechanical work.As it draws the wraps from the storage unit ,it shows material interaction storage subsystem.Even machine has the functionality of giving an indication after the completion of wrapping show shows Energy and data interaction with indication unit.
    
