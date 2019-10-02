@@ -22,3 +22,12 @@
 
 ### JUSTIFICATION:It's the main subsystem ,which does most of the mechanical work.As it draws the wraps from the storage unit ,it shows material interaction storage subsystem.Even machine has the functionality of giving an indication after the completion of wrapping show shows Energy and data interaction with indication unit.
    
+
+
+|INDICATION UNIT|TYPE OF INTERATION|STORAGE UNIT|WRAPPING|
+|-----|----|---|----|
+||ENERGY|YES|YES|
+||DATA|YES|YES|
+||MATERIAL|NO|NO|
+JUSTIFICATION:Indication unit receives signals from wrapping unit when the process of  wrapping ends and it also receives commands or signals from storage unit when all wraps are gets used.Therefore it shows Data interaction with the other two sub systems of the machine.
+
