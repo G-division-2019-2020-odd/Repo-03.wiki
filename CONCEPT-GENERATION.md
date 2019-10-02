@@ -45,11 +45,18 @@
 ||Portability|6||
 ||Maintenance|4||
 ||Cost|3||
-|1|Safety|9||
+|3|Safety|9||
 ||Usage of standard parts |7||
 ||Portability|6||
 ||Maintenance|4||
 ||Cost|3||
+|4|Safety|9||
+||Usage of standard parts |7||
+||Portability|6||
+||Maintenance|4||
+||Cost|3||
+
+
 
 
 
