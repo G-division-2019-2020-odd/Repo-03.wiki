@@ -38,6 +38,11 @@
 
 
 ## **CONCEPTUAL DESIGNS**
+### DESIGN 1
+### DESIGN 2
+### DESIGN 3
+### DESIGN 4
+![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/IM.jpg)
 
 
 
