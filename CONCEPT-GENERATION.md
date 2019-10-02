@@ -22,8 +22,11 @@
 # Pugh chart
  |S.no|OBJRCTIVES|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
 |--|---------------------------------------------------------|-------------------------------------------------------|----------------------------------------|---------|---------|
- |1|Safety|||||
- |2|Portablity|||||
- |3|Usage of standard|||||
- |4|Maintenance|||||
- |5|Cost|||||
+ |1|Safety  [9]|||||
+ |2|Portablity  [6]|||||
+ |3|Usage of standard  [7]|||||
+ |4|Maintenance  [4]|||||
+ |5|Cost  [3]|||||
+|6|+ Score|||||
+|7|- Score|||||
+|8|Total Score||||| 
