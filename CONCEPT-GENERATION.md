@@ -1,7 +1,9 @@
  # Conceptual Designs
  ## Design 1
  ## Design 2
+![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/IM.jpg)
  ## Design 3
+
  ## Design 4
 # IDENTIFIED AND PRIORITIZED OBJECTIVES
 1. Safety
