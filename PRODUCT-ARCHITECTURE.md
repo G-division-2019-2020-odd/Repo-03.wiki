@@ -20,5 +20,5 @@
 ||DATA|NO|YES|
 ||MATERIAL|YES|NO|
 
-JUSTIFICATION:It's the main subsystem ,which does most of the mechanical work.As it draws the wraps from the storage unit ,it shows material interaction storage subsystem.Even machine has the functionality of giving an indication after the completion of wrapping show shows Energy and data interaction with indication unit.
+### JUSTIFICATION:It's the main subsystem ,which does most of the mechanical work.As it draws the wraps from the storage unit ,it shows material interaction storage subsystem.Even machine has the functionality of giving an indication after the completion of wrapping show shows Energy and data interaction with indication unit.
    
