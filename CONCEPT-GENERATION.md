@@ -40,26 +40,26 @@
 ## JUSTIFICATION
 |Design no|Objective|Score Given|Justification|
 |------------------|---------------------------------|----------------------------------|---------------------------|
-|1|Safety|9||
-||Usage of standard parts |7||
-||Portability|6||
-||Maintenance|4||
-||Cost|3||
-|2|Safety|9||
-||Usage of standard parts |7||
-||Portability|6||
-||Maintenance|4||
-||Cost|3||
-|3|Safety|9||
-||Usage of standard parts |7||
-||Portability|6||
-||Maintenance|4||
-||Cost|3||
-|4|Safety|9||
-||Usage of standard parts |7||
-||Portability|6||
-||Maintenance|4||
-||Cost|3||
+|1|Safety|-||
+||Usage of standard parts |-||
+||Portability|++||
+||Maintenance|+||
+||Cost|+||
+|2|Safety|D|
+||Usage of standard parts |D|
+||Portability|D|
+||Maintenance|D|
+||Cost|D|
+|3|Safety|+||
+||Usage of standard parts |+||
+||Portability|-||
+||Maintenance|-||
+||Cost|+||
+|4|Safety|+||
+||Usage of standard parts |-||
+||Portability|+||
+||Maintenance|-||
+||Cost|-||
 
 
 
