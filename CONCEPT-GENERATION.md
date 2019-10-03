@@ -40,26 +40,26 @@
 ## JUSTIFICATION
 |Design no|Objective|Score Given|Justification|
 |------------------|---------------------------------|----------------------------------|---------------------------|
-|1|Safety|-||
-||Usage of standard parts |-||
-||Portability|++||
-||Maintenance|+||
-||Cost|+||
+|1|Safety|-|Because most of the parts of this design are projected outwards|
+||Usage of standard parts |-|various components used here are not usually used and has complex structure |
+||Portability|++|the whole system has a common base hence is mobile|
+||Maintenance|+|complex devices used here lower maintenance|
+||Cost|+|complex but economical as parts work on simpler mechanisms|
 |2|Safety|D|
 ||Usage of standard parts |D|
 ||Portability|D|
 ||Maintenance|D|
 ||Cost|D|
-|3|Safety|+||
-||Usage of standard parts |+||
-||Portability|-||
-||Maintenance|-||
-||Cost|+||
-|4|Safety|+||
-||Usage of standard parts |-||
-||Portability|+||
-||Maintenance|-||
-||Cost|-||
+|3|Safety|+|major parts compactly arranged in the base of the machine|
+||Usage of standard parts |+|parts used are non rare or commonly used |
+||Portability|-|it is connected to the power source by the means of wire make it less portable |
+||Maintenance|-|if the system gets some issue,an expert's skills are required|
+||Cost|+|uses very few components|
+|4|Safety|+|safer compared to other designs|
+||Usage of standard parts |-|uses motors of varying sizes and other parts|
+||Portability|+|has a mono base which makes it portable|
+||Maintenance|-|when compares to others maintenance might be more |
+||Cost|-|uses more parts ,which means requires more budget to build it|
 
 
 
