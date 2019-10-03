@@ -25,16 +25,16 @@
 |5|Cost|3|
 
 # PUGH CHART
- |S.no|OBJRCTIVES|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
+ |S.no|OBJECTIVES|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
 |--|---------------------------------------------------------|-------------------------------------------------------|----------------------------------------|---------|---------|
- |1|Safety  [9]|||||
- |2|Portablity  [6]|||||
- |3|Usage of standard  [7]|||||
- |4|Maintenance  [4]|||||
- |5|Cost  [3]|||||
-|6|+ Score|||||
-|7|- Score|||||
-|8|Total Score||||| 
+ |1|Safety  [9]|-|Datum|+|+|
+ |2|Portability  [6]|-|Datum|+|-|
+ |3|Usage of standard  [7]|-|Datum|+|-|
+ |4|Maintenance  [4]|+|Datum|-|-|
+ |5|Cost  [3]|+|Datum|+|-|
+|6|+ Score|21||18|16|
+|7|- Score|15||11|13|
+|8|Total Score|6||7|3| 
 
 
 ## JUSTIFICATION
