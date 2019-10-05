@@ -2,12 +2,12 @@
  ## Design 1
 ![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/d%201.PNG)
  ## Design 2
-
+![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/d12.PNG)
  ## Design 3
 ![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/abd2cca6-fc76-413e-b1f4-9bbb148029a2.jpg)
 
  ## Design 4
-![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/d%202.PNG)
+![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/d11.PNG)
 # IDENTIFIED AND PRIORITIZED OBJECTIVES
 1. Safety
 1. Portability or Mobility
