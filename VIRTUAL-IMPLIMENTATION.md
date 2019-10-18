@@ -10,4 +10,5 @@
 |5|	Servo motor|	-	|Rotation angle 180|	1|	-|
 |6|	Micro controller-	|Arduino mega	|AT2560	|1|	-|
 |7|	Wheels	|Acrylic rod|	|-|		|-|
+|8|Indicator|LED light|light indicating that the machine is on,and also indicates the wrapping is done|4|soldering|
 
