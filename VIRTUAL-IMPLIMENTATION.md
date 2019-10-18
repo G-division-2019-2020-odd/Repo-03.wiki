@@ -1,5 +1,7 @@
 # 3D MODEL
 # FLOW CHART
+# CIRCUIT DIAGRAM
+
 # BILL OF MATERIALS
 |S.NO	|Part name|	Materials used to make|	Part’s description|	Quantity required|	Fabrication if needed|
 |------------|-------------|----------------------|-----------------|------------|-------------------------------|
