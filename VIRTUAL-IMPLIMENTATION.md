@@ -11,4 +11,5 @@
 |6|	Micro controller-	|Arduino mega	|AT2560	|1|	-|
 |7|	Wheels	|Acrylic rod|	|-|		|-|
 |8|Indicator|LED light|light indicating that the machine is on,and also indicates the wrapping is done|4|soldering|
+||buzzer|to notify the completion of wrapping process|1||
 
