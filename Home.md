@@ -4,4 +4,5 @@ THIS IS TEAM 3.
 
 TEAM MEMBERS:CHINMAY,SHIVARAJ,PRAJWAL AND POONAM
 
-# we are working on the need statement : plastic wrapping machine
+WE ARE WORKIMG ON A NEED STATEMENT :PLASTIC WRAPPING
+
