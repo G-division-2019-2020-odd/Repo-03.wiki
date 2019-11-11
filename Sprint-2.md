@@ -3,7 +3,7 @@
 
 # CIRCUIT DIAGRAM![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(6).png)
 
-# FLOW CHART
+# FLOW CHART![](https://github.com/G-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(17).png)
 
 
 # BILL OF MATERIALS
